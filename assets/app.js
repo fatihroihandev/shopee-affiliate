@@ -524,4 +524,34 @@
       toast('Sudah sekitar 25 menit membaca. Istirahat sebentar: berdiri, minum, dan regangkan badan.', 'Oke', null, 12000);
     }
   }, 1000);
+
+  /* ======================================================
+     Proteksi Konten & Pencegahan Redistribusi
+     ====================================================== */
+  document.addEventListener('copy', function (e) {
+    var sel = window.getSelection();
+    if (!sel || !sel.rangeCount) return;
+    var text = sel.toString();
+    if (text.length > 40) {
+      var notice = '\n\n---\n© Shopee Affiliate Academy. Seluruh Hak Cipta Dilindungi Undang-Undang.\nDilarang keras mendistribusikan ulang materi ini tanpa izin tertulis.';
+      if (e.clipboardData) {
+        e.clipboardData.setData('text/plain', text + notice);
+        e.preventDefault();
+        toast('Materi dilindungi hak cipta. Atribusi perlindungan hak cipta disertakan saat menyalin.', 'Tutup', null, 4000);
+      }
+    }
+  });
+
+  document.addEventListener('contextmenu', function (e) {
+    if (e.target && e.target.closest('.prose') && !window.getSelection().toString() && e.target.tagName !== 'A' && e.target.tagName !== 'INPUT') {
+      toast('Materi ini dilindungi Hak Cipta. Dilarang mendistribusikan ulang atau menyalin massal.', 'Mengerti', null, 3000);
+    }
+  });
+
+  document.addEventListener('dragstart', function (e) {
+    if (e.target && (e.target.tagName === 'IMG' || e.target.closest('.prose'))) {
+      e.preventDefault();
+    }
+  });
+
 })();

@@ -530,7 +530,10 @@ details.ans.solo { margin: 16px 0; }
 .pager .prev { grid-column: 1; }
 
 .foot { max-width: var(--prose-w); margin: 3em auto 0; padding-top: 1.4em; border-top: 1px solid var(--line); font-size: 13.5px; color: var(--muted); line-height: 1.6; }
-.foot p { font-family: var(--font); }
+.foot p { font-family: var(--font); margin: 0 0 .5em; }
+.foot-copy { font-weight: 600; color: var(--fg); }
+.foot-disclaimer { font-size: 12.5px; opacity: .85; }
+img { -webkit-user-drag: none; user-drag: none; }
 
 /* tombol ke atas */
 .to-top {
@@ -711,6 +714,20 @@ details.ans.solo { margin: 16px 0; }
 }
 
 @media print {
+  body::before {
+    content: "DOKUMEN HAK CIPTA DILINDUNGI - DILARANG MEMPERBANYAK / MENDISTRIBUSIKAN ULANG";
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-35deg);
+    font-size: 24pt;
+    font-weight: bold;
+    color: rgba(0, 0, 0, 0.08);
+    pointer-events: none;
+    z-index: 99999;
+    text-align: center;
+    width: 100%;
+  }
   .top, .sidebar, .toc, .toc-mobile, .pager, .complete, .scrim, .skip, .bottom-nav, .to-top, .read-progress, .prefs, .toast-wrap, .copy-btn { display: none !important; }
   .shell { display: block; }
   body { background: #fff; color: #000; font-size: 12pt; padding: 0; }
