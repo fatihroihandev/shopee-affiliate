@@ -39,12 +39,22 @@ Tanpa XAMPP, cukup buka `index.html` di browser.
 
 ## Menayangkan di GitHub Pages
 
-1. Buat repository baru di GitHub, lalu unggah seluruh isi folder ini.
-2. Buka **Settings → Pages**.
-3. Pada **Build and deployment**, pilih **Deploy from a branch**. Pilih branch `main` dan folder `/ (root)`, lalu **Save**.
-4. Tunggu beberapa menit. Alamatnya akan berbentuk `https://NAMA-AKUN.github.io/NAMA-REPO/`.
+1. Unggah/push folder ini ke repositori GitHub Anda.
+2. Di repositori GitHub, buka **Settings → Pages**.
+3. Pada **Build and deployment** > **Source**, pilih **Deploy from a branch**.
+4. Pilih branch `main` dan folder `/ (root)`, lalu klik **Save**.
+5. Tunggu 1–3 menit. Alamat situs akan aktif di `https://NAMA-AKUN.github.io/NAMA-REPO/`.
 
-Semua link di situs ini relatif, jadi tetap jalan di alamat subfolder seperti di atas. File `.nojekyll` memastikan GitHub tidak memproses ulang file.
+Semua link di situs ini relatif, jadi berjalan lancar di subfolder maupun custom domain. File `.nojekyll` memastikan GitHub Pages menyajikan seluruh aset dan file secara langsung.
+
+## Lisensi & Hak Cipta (All Rights Reserved)
+
+Proyek, kurikulum, kode, dan seluruh materi di dalamnya dilindungi hak cipta eksklusif (**All Rights Reserved**).
+
+- **Hanya untuk konsumsi pribadi (Personal Use Only)**.
+- **Dilarang keras mendistribusikan ulang**, mempublikasikan ulang (re-publish), mengunggah ulang (re-upload), menjual kembali, atau membuat salinan/mirror publik baik sebagian maupun seluruhnya tanpa izin tertulis dari pemegang hak cipta.
+- Pelanggaran terhadap materi ini dapat dikenakan tindakan hukum dan pelaporan DMCA Takedown Notice resmi ke GitHub.
+- Lihat file [LICENSE](LICENSE) untuk ketentuan hukum lengkap.
 
 ## Mengubah isi materi
 

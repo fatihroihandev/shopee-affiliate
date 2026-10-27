@@ -470,6 +470,9 @@ TEMPLATE = """<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{title} · {site}</title>
 <meta name="description" content="{desc}">
+<meta name="robots" content="noarchive">
+<meta name="author" content="Shopee Affiliate Academy">
+<meta name="copyright" content="© 2026 Shopee Affiliate Academy. All Rights Reserved.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#EE4D2D">
 <link rel="icon" href="{root}assets/favicon.svg" type="image/svg+xml">
@@ -510,7 +513,8 @@ TEMPLATE = """<!doctype html>
 {complete}
 {pager}
 <footer class="foot">
-  <p>Materi pembelajaran, bukan nasihat hukum atau pajak. Aturan Shopee Affiliate bisa berubah, jadi selalu cek sumber resmi dan catat tanggal pemeriksaannya. Situs ini bukan situs resmi Shopee.</p>
+  <p class="foot-copy">&copy; 2026 Shopee Affiliate Academy. All Rights Reserved. Hak Cipta Dilindungi Undang-Undang. Dilarang keras menyalin, memodifikasi, atau mendistribusikan ulang materi ini tanpa izin tertulis.</p>
+  <p class="foot-disclaimer">Materi pembelajaran, bukan nasihat hukum atau pajak. Aturan Shopee Affiliate bisa berubah, jadi selalu cek sumber resmi dan catat tanggal pemeriksaannya. Situs ini bukan situs resmi Shopee.</p>
 </footer>
 </main>
 {toc}
