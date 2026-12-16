@@ -232,7 +232,8 @@ def sidebar_html(current: Page) -> str:
                    f'<span class="lv-count">0/{len(mods)}</span></summary>')
         out.append(link(lv, "Ringkasan level"))
         for m in mods:
-            out.append(link(m, f"Modul {m.number:02d} — {re.sub(r'^Modul \d+\s*[—:]\s*', '', m.title)}"))
+            short_title = re.sub(r"^Modul \d+\s*[—:]\s*", "", m.title)
+            out.append(link(m, f"Modul {m.number:02d} — {short_title}"))
         out.append("</details>")
     out.append('<div class="nav-group"><p class="nav-label">Praktik</p>')
     out.append(link(get("8 Project Praktik Wajib.md")))
